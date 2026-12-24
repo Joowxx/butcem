@@ -1,0 +1,1 @@
+Bütçem 2.0: ÖNCE iPhone Bütçem > Ayarlar > Yedek indir (JSON) ile yedek al. GitHub butcem deposunun ana dizinine index.html, sw.js ve extras.js dosyalarını yükle ve Commit changes yap. Mevcut diğer dosyaları silme. Yayın tamamlanınca uygulamayı kapatıp aç. Altın fiyatı otomatik çekilmez: Bigpara bağlantısını açıp gram fiyatını elle girebilirsin. Veriler cihazda kalır.
