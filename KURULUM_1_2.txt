@@ -1,0 +1,1 @@
+Bütçem 1.2 (düzenlenmiş form): Önce iPhone Bütçem > Ayarlar > Yedek indir (JSON) ile yedek al. ZIP içindeki index.html, sw.js, manifest.webmanifest ve icon-v12.png dosyalarını GitHub butcem deposunun ana dizinine yükle. Commit changes yap. GitHub Pages yayınını bekle, uygulamayı kapatıp aç. iPhone simgesi eski kalırsa yedek almadan ana ekran uygulamasını kaldırma.
