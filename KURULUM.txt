@@ -1,11 +1,1 @@
-BÜTÇEM 1.0 - KURULUM
-
-1. ZIP dosyasını bilgisayarında aç.
-2. index.html, sw.js, manifest.webmanifest ve icon.svg dosyalarını aynı klasörde tut.
-3. Bu klasörü HTTPS destekli statik bir web barındırma hizmetine (ör. GitHub Pages veya Netlify) yükle.
-4. iPhone Safari'de HTTPS adresini aç, Paylaş > Ana Ekrana Ekle'yi seç.
-5. İlk açılışta internet bağlantısı gerekir. Daha sonra çevrimdışı çalışabilir.
-
-ÖNEMLİ: Sadece index.html dosyasını telefonda açmak PWA kurulumu için yeterli değildir; HTTPS sunucusu ve service worker gerekir.
-Kayıtlar cihazın tarayıcı depolamasında tutulur; düzenli JSON yedeği al. Tarayıcı verileri temizlenirse kayıtlar silinebilir. Yedek dosyaları hassas finansal bilgiler içerir.
-Yayınladığın site adresini bilenler uygulamanın boş bir kopyasını açabilir; senin yerel kayıtlarını göremezler. Site kodunu özel tutmak istiyorsan özel barındırma/erişim kontrolü gerekir.
+Bütçem 1.1: Önce mevcut uygulamadan Ayarlar > Yedek indir (JSON) ile yedek al. GitHub butcem deposunun ana dizinindeki index.html, sw.js ve manifest.webmanifest dosyalarını bu pakettekilerle değiştir; icon.png dosyasını ekle. GitHub Pages aynı adresi korusun. iPhone uygulamasını tamamen kapatıp yeniden aç. Logo eski görünürse iPhone ana ekranı simgesini kaldırıp aynı URL ile yeniden eklemek gerekebilir; öncesinde mutlaka yedek al. Veri anahtarı butcem_records_v1 korunmuştur.
