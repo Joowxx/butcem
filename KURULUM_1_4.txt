@@ -1,0 +1,1 @@
+Bütçem 1.4: iPhone uzun basma ile yazı seçimi engellendi; form alanlarında yazı seçimi devam eder. Önce Bütçem Ayarlar > Yedek indir (JSON) ile yedek al. GitHub butcem deposunda index.html ve sw.js dosyalarını değiştir, Commit changes yap. GitHub Pages yayınını bekle, iPhone uygulamasını kapatıp yeniden aç. Uygulamayı silme.
